@@ -1,0 +1,18 @@
+Bundled fonts in this directory are distributed under the SIL Open Font License 1.1.
+
+ZCOOL XiaoWei
+Copyright (c) ZCOOL (https://www.zcool.com.cn)
+License: SIL Open Font License 1.1
+
+Ma Shan Zheng
+Copyright (c) Ma Shan Zheng
+License: SIL Open Font License 1.1
+
+Long Cang
+Copyright (c) Long Cang
+License: SIL Open Font License 1.1
+
+Full license text: https://openfontlicense.org
+
+These fonts may be used, modified, and redistributed under the terms of the OFL.
+They must not be sold by themselves, and derivative fonts must remain under the OFL.
